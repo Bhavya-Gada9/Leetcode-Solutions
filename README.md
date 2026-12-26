@@ -54,4 +54,12 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3842-toggle-light-bulbs](https://github.com/Bhavya-Gada9/Leetcode-Solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
+## Math
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2485-find-the-pivot-integer](https://github.com/Bhavya-Gada9/Leetcode-Solutions/tree/main/2485-find-the-pivot-integer/) | Easy |
+## Prefix Sum
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2485-find-the-pivot-integer](https://github.com/Bhavya-Gada9/Leetcode-Solutions/tree/main/2485-find-the-pivot-integer/) | Easy |
 <!---LeetCode Topics End-->
