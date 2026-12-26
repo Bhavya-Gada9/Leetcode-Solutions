@@ -36,4 +36,20 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Bhavya-Gada9/Leetcode-Solutions/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
 | [0686-repeated-string-match](https://github.com/Bhavya-Gada9/Leetcode-Solutions/tree/main/0686-repeated-string-match/) | Medium |
+## Array
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3842-toggle-light-bulbs](https://github.com/Bhavya-Gada9/Leetcode-Solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
+## Hash Table
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3842-toggle-light-bulbs](https://github.com/Bhavya-Gada9/Leetcode-Solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
+## Sorting
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3842-toggle-light-bulbs](https://github.com/Bhavya-Gada9/Leetcode-Solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
+## Simulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3842-toggle-light-bulbs](https://github.com/Bhavya-Gada9/Leetcode-Solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
 <!---LeetCode Topics End-->
