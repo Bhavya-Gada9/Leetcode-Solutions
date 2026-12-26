@@ -39,6 +39,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1502-can-make-arithmetic-progression-from-sequence](https://github.com/Bhavya-Gada9/Leetcode-Solutions/tree/main/1502-can-make-arithmetic-progression-from-sequence/) | Easy |
 | [3842-toggle-light-bulbs](https://github.com/Bhavya-Gada9/Leetcode-Solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
@@ -47,6 +48,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1502-can-make-arithmetic-progression-from-sequence](https://github.com/Bhavya-Gada9/Leetcode-Solutions/tree/main/1502-can-make-arithmetic-progression-from-sequence/) | Easy |
 | [3842-toggle-light-bulbs](https://github.com/Bhavya-Gada9/Leetcode-Solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Simulation
 | Problem Name | Difficulty |
