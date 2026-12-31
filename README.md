@@ -41,6 +41,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1502-can-make-arithmetic-progression-from-sequence](https://github.com/Bhavya-Gada9/Leetcode-Solutions/tree/main/1502-can-make-arithmetic-progression-from-sequence/) | Easy |
+| [2239-find-closest-number-to-zero](https://github.com/Bhavya-Gada9/Leetcode-Solutions/tree/main/2239-find-closest-number-to-zero/) | Easy |
 | [3842-toggle-light-bulbs](https://github.com/Bhavya-Gada9/Leetcode-Solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
